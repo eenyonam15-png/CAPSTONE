@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | SkillLink</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="SkillLink home">
+        <svg class="icon" style="width:30px;height:30px;color:var(--navy)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg>
+        <span><span class="skill">Skill</span><span class="link">link</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="find-services.html">Find Services</a>
+        <a href="find-services.html#categories">Categories</a>
+        <a href="register-provider.html">Become a Service Provider</a>
+        <a href="about.html">About Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="login.html" class="login-link">Login</a>
+        <a href="register-customer.html" class="btn btn-primary">Sign Up</a>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg class="icon" style="width:24px;height:24px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ LOGIN ============ -->
+  <main class="auth-page">
+    <div class="container auth-grid">
+
+      <!-- Left column -->
+      <aside class="auth-intro">
+        <span class="eyebrow">Your SkillLink account</span>
+        <h1 class="h1">Welcome back.</h1>
+        <p class="lead">Log in to manage your profile, keep your favourite professionals close, or showcase your work.</p>
+
+        <img class="photo" src="IMG_7572.JPG.jpeg" alt="An electrician in a high-visibility vest working on a ladder">
+
+        <div class="panel">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--navy)"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          <h4>Simple, direct connections.</h4>
+          <p>SkillLink helps you find people. All job discussions happen directly by phone or WhatsApp — not in an in-platform chat.</p>
+        </div>
+      </aside>
+
+      <!-- Right column: login form -->
+      <section class="card auth-card">
+        <h1>Login</h1>
+        <p class="subtitle">Enter the details you used to sign up.</p>
+
+        <form data-demo>
+          <div class="form-group">
+            <label for="identifier">Email or phone</label>
+            <input class="input" type="text" id="identifier" name="identifier" placeholder="ama@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <div class="input-wrap">
+              <input class="input" type="password" id="password" name="password" placeholder="••••••••••" required>
+              <button type="button" class="input-icon" data-toggle-password aria-label="Show password">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.53 13.53 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><path d="m2 2 20 20"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <label class="checkbox">
+            <input type="checkbox" name="remember">
+            Remember me
+          </label>
+
+          <a href="#" class="forgot">Forgot password?</a>
+
+          <button type="submit" class="btn btn-primary btn-block">Login</button>
+        </form>
+
+        <p class="auth-switch">New to SkillLink? <a href="register-customer.html">Create account</a></p>
+
+        <div class="auth-choices">
+          <a href="register-customer.html" class="btn btn-outline">As a Customer</a>
+          <a href="register-provider.html" class="btn btn-outline">As a Provider</a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo">
+            <svg class="icon" style="width:28px;height:28px;color:#fff" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg>
+            <span><span class="skill">Skill</span><span class="link">link</span></span>
+          </a>
+          <p class="footer-tagline">Find the Right Hands for Every Job.</p>
+          <p class="footer-sub">Everyday skills. Local connections. Made for Ghana.</p>
+        </div>
+        <div>
+          <h5>Explore</h5>
+          <ul>
+            <li><a href="find-services.html">Browse Services</a></li>
+            <li><a href="register-provider.html">Become a Provider</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Support</h5>
+          <ul>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Stay connected</h5>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <p class="copyright">© 2026 SkillLink · BIT 293 university project. Sample profiles and illustrative contacts.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
